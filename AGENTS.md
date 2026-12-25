@@ -11,3 +11,11 @@ Projeto de estudo em `C:\indica`, com React, TypeScript estrito e Vite. A interf
 - A cada implementação, executar testes relevantes e `npm run check` antes de concluir. Conferir a interface em desktop e celular quando houver alteração visual.
 - Revisar `git diff` e `git diff --cached --check` antes de commitar. Não pular o pre-commit.
 - Fazer commits descritivos e push para `origin` após as verificações, como autorizado pelo usuário. Não fazer force-push nem versionar credenciais, `.env`, dependências ou builds.
+
+## GitHub e integração na main
+
+- Antes de editar, confira instruções, skills aplicáveis, identidade Git associada ao GitHub, status, origem, branch padrão, proteções e alterações locais. Preserve o trabalho alheio e use uma cópia limpa se necessário.
+- Versione entregas reais com commits descritivos e faça push ao repositório correto. Revise o diff completo e o conteúdo preparado. Exclua credenciais, arquivos de ambiente reais, dados pessoais e artefatos de build. Preserve a visibilidade existente.
+- Integre na `main` assim que a entrega atender ao pedido e estiver pronta para uso. Exija revisão do diff, testes pertinentes, build quando aplicável, CI e aprovações exigidas, ausência de conflitos, compatibilidade com dados existentes e avaliação de deploy e reversão. Silêncio ou tempo sem pedidos não são aceite.
+- Use branch e PR para mudanças de risco, colaboração ou proteção da branch. Alterações pequenas e verificadas podem ir direto à `main` quando permitido. Prefira fast-forward ou merge que preserve os commits originais. Não force push, não reescreva histórico compartilhado e não crie atividade artificial.
+- Se houver pendência, mantenha o trabalho seguro na branch e informe o bloqueio. Se o push disparar produção, preserve o serviço e só publique com autorização. Confirme no remoto que a `main` contém os commits, confira os checks e informe o resultado e os links. Não prometa que o gráfico atualizará imediatamente.

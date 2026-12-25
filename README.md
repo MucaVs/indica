@@ -64,3 +64,9 @@ git push origin main
 O `npm ci` instala o hook do Husky: cada commit executa `npm run check` e verifica erros de whitespace no diff. O GitHub Actions executa as mesmas verificações em pushes e pull requests. Se o Git pedir autenticação, conclua o login pelo Git Credential Manager ou `gh auth login`.
 
 Tipografia DM Sans e Manrope via Google Fonts, com fallback local sem serifa. Ícones Lucide.
+
+## Fluxo de contribuição
+
+Integramos na `main` quando a entrega já pode ser usada, passou pela revisão e pelas verificações do projeto e tem um caminho seguro de publicação e reversão. Usamos uma branch e um pull request para mudanças de risco ou quando as proteções exigem. Ajustes pequenos e validados podem seguir direto para a `main`.
+
+Configure um e-mail vinculado ao GitHub antes de criar commits. Preserve os commits originais na integração e confirme que chegaram à branch padrão. Mantenha segredos e artefatos locais fora do Git. Consulte o `AGENTS.md` para as verificações da entrega.
