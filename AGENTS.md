@@ -19,3 +19,9 @@ Projeto de estudo em `C:\indica`, com React, TypeScript estrito e Vite. A interf
 - Integre na `main` assim que a entrega atender ao pedido e estiver pronta para uso. Exija revisão do diff, testes pertinentes, build quando aplicável, CI e aprovações exigidas, ausência de conflitos, compatibilidade com dados existentes e avaliação de deploy e reversão. Silêncio ou tempo sem pedidos não são aceite.
 - Use branch e PR para mudanças de risco, colaboração ou proteção da branch. Alterações pequenas e verificadas podem ir direto à `main` quando permitido. Prefira fast-forward ou merge que preserve os commits originais. Não force push, não reescreva histórico compartilhado e não crie atividade artificial.
 - Se houver pendência, mantenha o trabalho seguro na branch e informe o bloqueio. Se o push disparar produção, preserve o serviço e só publique com autorização. Confirme no remoto que a `main` contém os commits, confira os checks e informe o resultado e os links. Não prometa que o gráfico atualizará imediatamente.
+
+## Coordenação no Codex
+
+Use equipe-enxuta para distribuir tarefas independentes e harness-pratico para definir entradas e validar resultados. Resolva tarefas simples diretamente. Use texto-direto na comunicação, marca-startup em novas marcas e sistema-compartilhado em interfaces. Os perfis ficam em `.codex/agents` e as skills em `.agents/skills`.
+
+Inclua o coordenador no limite de dez agentes e respeite a capacidade da sessão. Se um especialista não estiver disponível, use um agente permitido com o mesmo escopo ou execute diretamente e sinalize a limitação. Não simule delegação. Na nuvem, use apenas ferramentas disponíveis no ambiente. Não dependa do Windows local nem envie dados privados a fornecedores externos. Preserve as regras de testes, publicação e aprovação deste projeto.
